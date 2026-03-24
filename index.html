@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Práctica de LocalStorage</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            padding: 20px;
+            text-align: center;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin: 10px;
+            cursor: pointer;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .btn-save {
+            background-color: #e1f5fe;
+        }
+
+        .btn-get {
+            background-color: #f1f8e9;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Manejo de LocalStorage</h1>
+
+    <button class="btn-save" onclick="guardarLocalStorage()">Guardar Datos</button>
+    <button class="btn-get" onclick="obtenerLocalStorage()">Obtener Datos</button>
+
+    <script src="almacenamientointerno.js"></script>
+    <script src="recuperar.js"></script>
+
+</body>
+
+</html>
